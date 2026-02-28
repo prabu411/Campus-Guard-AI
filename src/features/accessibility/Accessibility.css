@@ -1,0 +1,101 @@
+.accessibility-hub {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.page-header h2 {
+    font-size: 2rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+.hub-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+    .hub-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.card-header {
+    margin-bottom: 1rem;
+}
+
+.card-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.25rem;
+    color: var(--primary);
+}
+
+.card-body .description {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+    margin-bottom: 1rem;
+}
+
+.simple-reading-mode {
+    font-family: 'Comic Sans MS', 'OpenDyslexic', sans-serif !important;
+    font-size: 1.25rem;
+    line-height: 2 !important;
+    letter-spacing: 1px;
+    background-color: var(--bg-surface) !important;
+    color: var(--text-primary) !important;
+    border: 2px solid var(--primary);
+}
+
+.card-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.stt-display {
+    min-height: 120px;
+    padding: 1rem;
+    border-radius: 6px;
+    background-color: var(--bg-surface-elevated);
+    border: 1px solid var(--border-color);
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+    overflow-y: auto;
+    max-height: 250px;
+}
+
+.placeholder-text {
+    color: var(--text-secondary);
+    font-style: italic;
+    opacity: 0.7;
+}
+
+.btn-danger {
+    background-color: var(--danger);
+    color: white;
+}
+
+.pulse-recording {
+    animation: pulse 2s infinite;
+}
+
+.active-outline {
+    border-color: var(--primary);
+    color: var(--primary);
+    background-color: rgba(237, 28, 36, 0.05);
+}

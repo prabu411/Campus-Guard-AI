@@ -1,0 +1,92 @@
+.smart-classroom {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.classroom-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+    .classroom-grid {
+        grid-template-columns: 1.5fr 1fr;
+    }
+}
+
+.results-container {
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.tags-container {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.tag-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    padding: 0.25rem 0.75rem;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.summary-box {
+    background-color: var(--bg-surface);
+    padding: 1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    border-left: 3px solid var(--success);
+}
+
+.btn-verify {
+    background-color: var(--bg-surface-elevated);
+    border: 2px dashed var(--primary);
+    color: var(--primary);
+    padding: 1.5rem;
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+}
+
+.btn-verify:hover {
+    background-color: rgba(237, 28, 36, 0.05);
+    transform: translateY(-2px);
+}
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.py-4 {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.font-bold {
+    font-weight: bold;
+}
+
+.inline {
+    display: inline-block;
+}
+
+.mr-2 {
+    margin-right: 0.5rem;
+}

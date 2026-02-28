@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Core AMD Inspired Theme - Light Mode Defaults */
+  --color-amd-red: #ED1C24;
+  --color-amd-red-dark: #C60000;
+  --color-amd-black: #000000;
+  --color-amd-dark-gray: #161616;
+  --color-amd-gray: #333333;
+  --color-amd-light-gray: #F0F0F0;
+
+  /* Semantic Variables - Light Mode */
+  --bg-primary: #f8f9fa;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #ffffff;
+
+  --text-primary: #121212;
+  --text-secondary: #555555;
+  --text-inverse: #ffffff;
+
+  --border-color: #e0e0e0;
+
+  --primary: var(--color-amd-red);
+  --primary-hover: var(--color-amd-red-dark);
+
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: var(--color-amd-red);
+
+  --sidebar-width: 250px;
+  --header-height: 64px;
+
+  /* Font */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+[data-theme='dark'] {
+  /* Semantic Variables - Dark Mode (AMD True Black Focus) */
+  --bg-primary: var(--color-amd-black);
+  --bg-surface: var(--color-amd-dark-gray);
+  --bg-surface-elevated: var(--color-amd-gray);
+
+  --text-primary: #F9F9F9;
+  --text-secondary: #A0A0A0;
+  --text-inverse: #ffffff;
+
+  --border-color: #2A2A2A;
+}
+
+[data-theme='high-contrast'] {
+  --bg-primary: #000000;
+  --bg-surface: #000000;
+  --text-primary: #FFFF00;
+  /* Yellow on black is standard high-contrast */
+  --text-secondary: #FFFFFF;
+  --primary: #FFFF00;
+  --primary-hover: #FFFFFF;
+  --border-color: #FFFF00;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-family);
+  border: none;
+  background: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  gap: 0.5rem;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--text-inverse);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-surface-elevated);
+}
+
+.card {
+  background-color: var(--bg-surface);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-color);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+[data-theme='dark'] .card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(237, 28, 36, 0.1);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(237, 28, 36, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(237, 28, 36, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(237, 28, 36, 0);
+  }
+}
+
+.alert-pulse {
+  animation: pulse 2s infinite;
+}
